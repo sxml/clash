@@ -114,3 +114,4 @@ IP-CIDR,64.23.132.171/32,no-resolve
 # DOMAIN-SUFFIX,huggingface.co
 # DOMAIN-SUFFIX,midjourney.com
 # DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,manus.im
